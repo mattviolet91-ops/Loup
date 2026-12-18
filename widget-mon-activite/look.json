@@ -1,0 +1,15 @@
+{
+  "level": 2,
+  "use": "office",
+  "core": "Money still to collect, overdue invoices to chase (client, amount due, days late), quotes awaiting an answer (client, amount, end of validity), money collected this month, today's agenda (time, what, client, town); each row opens its page in the app",
+  "asked": "",
+  "theme": false,
+  "build": "digest",
+  "things": ["invoice slip", "rubber stamp", "receipt roll", "clipboard", "calendar page", "cash box"],
+  "ideas": [
+    {"name": "Receipt total", "body": "a receipt slip with a zigzag torn foot, the total still to collect printed big on it", "holds": "the slip holds the total to collect; rows under it are the overdue invoices with their amounts", "detail": "no coins, no hands, no shop", "own": false, "ground": "#F4F1EA, #1F2A33, #C0392B, #2E7D5B; dark #161B20", "type": "default", "rows": "client name over days late, amount due at the right", "fit": 4, "calm": false},
+    {"name": "Overdue bars", "body": "one flat bar per overdue invoice, its length the days late, amber under 30 days, red beyond", "holds": "hero: total to collect; bars: each overdue invoice; tiles: quotes pending and collected this month", "detail": "no axes, no grid", "own": false, "ground": "#FFFFFF, #14213D, #E07A1F, #C0392B; dark #121821", "type": "default", "rows": "client and days late, amount due right aligned", "fit": 4, "calm": false},
+    {"name": "Day ruler", "body": "a horizontal ruler from 7h to 19h with today's appointments as rounded blocks, money tiles above", "holds": "ruler: today's agenda; tiles: to collect, overdue, quotes pending", "detail": "no clock face", "own": false, "ground": "#EEF2F6, #0F2740, #2F6DB0, #E07A1F; dark #0D1620", "type": "rounded", "rows": "time chip, what and client, town", "fit": 3, "calm": false},
+    {"name": "Plain ledger", "body": "white card, ink text, one accent for what is late, thin figures in columns", "holds": "hero amount, then counts and lists as rows", "detail": "no picture", "own": false, "ground": "#FFFFFF, #111418, #C0392B, #2E7D5B; dark #15181C", "type": "default", "rows": "client over a gray line, amount right", "fit": 5, "calm": true}
+  ]
+}
