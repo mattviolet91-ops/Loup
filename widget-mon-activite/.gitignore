@@ -1,0 +1,10 @@
+# Données réelles de l'entreprise (clients, montants) : jamais dans un dépôt
+data.json
+# Fichiers produits par l'outil de vérification du widget (refaits à chaque contrôle)
+*.svg
+index.html
+preview.json
+start.js
+kept/
+.rounds.json
+review.json

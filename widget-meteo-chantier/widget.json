@@ -1,0 +1,10 @@
+{"skill": "8c08d1b6.80703866", "harness": "1.1", 
+  "name": "Météo chantier",
+  "prompt": "créer moi des widget pour mon iPhone : pour un couvreur, peut-on monter sur le toit maintenant et jusqu'à quand, pluie et rafales heure par heure sur la journée de travail (8h-17h), risque de gel, et le verdict des jours suivants",
+  "look": {"level": 2, "style": "Tile ridge", "idea": "Roof workable now, until when, hour by hour", "hero": "The verdict for now: Toit OK, Pluie, Vent fort, Gel", "archetype": "dots", "palette": "deep ground by verdict (green OK, blue rain, rust wind, indigo frost), white ink, clay tiles, pale yellow for now", "type": "default"},
+  "hosts": ["api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{"kind": "clock", "origin": "inferred", "every": 60}, {"kind": "poll", "origin": "inferred", "minutes": 30}]
+}

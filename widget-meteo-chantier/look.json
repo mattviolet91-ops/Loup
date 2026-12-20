@@ -1,0 +1,15 @@
+{
+  "level": 2,
+  "use": "office",
+  "core": "Can I work on the roof: verdict now and until when, hourly rain and wind gusts for the working day, frost risk, the next days' verdict",
+  "asked": "",
+  "theme": false,
+  "build": "weather",
+  "things": ["roof tiles on a ridge", "windsock", "rain gauge tube", "gutter", "scaffold plank", "tarp"],
+  "ideas": [
+    {"name": "Tile ridge", "body": "a row of flat roof tiles, one per hour of the work day, each tile filled by its verdict color (slate ok, blue rain, orange wind, ice frost)", "holds": "big verdict word and until-when on top, tiles = hours with hour labels, gusts and rain under", "detail": "no house, no sky, no drops", "own": false, "ground": "#F3F5F7, #1C2530, #3C7A4E, #2F6DB0, #C2591A; dark #14191F", "type": "default", "rows": "day name, verdict word with colored mark, rain mm and max gusts", "fit": 5, "calm": false},
+    {"name": "Windsock", "body": "a striped windsock lying flat, its stripes filled up to the gust strength", "holds": "filled stripes = gusts, verdict beside, rain chance below", "detail": "no pole, no landscape", "own": true, "ground": "#FFFFFF, #E4572E, #222222, #9AA5B1; dark #16181B", "type": "rounded", "rows": "hour, stripe count, rain chance", "fit": 3, "calm": false},
+    {"name": "Rain gauge", "body": "a tall graduated tube on the left filling with the day's rain, verdict at the right", "holds": "fill level = rain mm today, marks = hours", "detail": "no clouds", "own": false, "ground": "#EEF3F8, #10324F, #3B82C4, #F2A33A; dark #0E1620", "type": "default", "rows": "day, rain mm, gusts", "fit": 3, "calm": false},
+    {"name": "Plain card", "body": "white card, ink text, small blue bars for rain and orange ticks for gusts per hour", "holds": "verdict text, bars per hour", "detail": "no picture", "own": false, "ground": "#FFFFFF, #111418, #2F6DB0, #C2591A; dark #15181C", "type": "default", "rows": "day, verdict, rain and gusts", "fit": 4, "calm": true}
+  ]
+}
