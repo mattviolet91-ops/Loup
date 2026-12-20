@@ -1,0 +1,34 @@
+{
+ "skill": "870f07ed.56716051",
+ "harness": "1.1",
+ "name": "Mon activité",
+ "prompt": "widget « Mon activité » pour l'iPhone du gérant : devis en attente de réponse, factures à encaisser (dont celles en retard) et rendez-vous du jour, lus chaque matin à 7 h dans l'application de devis ; retards plus visibles, devis qui expirent bientôt signalés, raccourcis vers la page Relances",
+ "look": {
+  "level": 2,
+  "style": "Overdue bars",
+  "idea": "Money to collect, who is late, what is pending",
+  "hero": "The amount still to collect",
+  "archetype": "color-coded list",
+  "palette": "deep navy ground, white ink, amber accent, coral for invoices 30 days late or more",
+  "type": "default"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "asked",
+   "words": "chaque matin à 7 h",
+   "cron": "CRON_TZ=Europe/Paris 31 6 * * *",
+   "when": "chaque matin vers 7 h",
+   "reads": [],
+   "most": {
+    "money": 20,
+    "agenda": 10
+   }
+  }
+ ]
+}
